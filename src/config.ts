@@ -1,7 +1,7 @@
 export const SITE = {
-  website: "https://chrisbarcy.com/", // replace this with your deployed domain
+  website: "https://chrisbarcy.dev/", // replace this with your deployed domain
   author: "Chris Barcy",
-  profile: "https://chrisbarcy.com",
+  profile: "https://chrisbarcy.dev",
   desc: "Cybersecurity Professional & SOC Analyst.",
   title: "Chris Barcy",
   ogImage: "astropaper-og.jpg",

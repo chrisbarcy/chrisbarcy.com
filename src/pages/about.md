@@ -3,35 +3,15 @@ layout: ../layouts/AboutLayout.astro
 title: "About"
 ---
 
-AstroPaper is a minimal, accessible and SEO-friendly blog theme built with [Astro](https://astro.build/) and [Tailwind CSS](https://tailwindcss.com/).
-
-![Astro Paper](public/astropaper-og.jpg)
-
-AstroPaper provides a solid foundation for blogs, or even portfolios\_ with full markdown support, built-in dark mode, and a clean layout that works out-of-the-box.
-
-The blog posts in this theme also serve as guides, docs or example articles\_ making AstroPaper a flexible starting point for your next content-driven site.
-
-## Features
-
-AstroPaper comes with a set of useful features that make content publishing easy and effective:
-
-- SEO-friendly
-- Fast performance
-- Light & dark mode
-- Highly customizable
-- Organizable blog posts
-- Responsive & accessible
-- Static search with [PageFind](https://pagefind.app/)
-- Automatic social image generation
-
-and so much more.
-
-## Show your support
-
-If you like [AstroPaper](https://github.com/satnaing/astro-paper), consider giving it a star ⭐️.
-
-Found a bug 🐛 or have an improvement ✨ in mind? Feel free to open an [issue](https://github.com/satnaing/astro-paper/issues), submit a [pull request](https://github.com/satnaing/astro-paper/pulls) or start a [discussion](https://github.com/satnaing/astro-paper/discussions).
-
-If you find this theme helpful, you can also [sponsor me on GitHub](https://github.com/sponsors/satnaing) or [buy me a coffee](https://buymeacoffee.com/satnaing) to show your support — every penny counts.
-
-Kyay zuu! 🙏🏼
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 2.25rem; margin-top: 1.5rem;">
+  <div style="width: 190px; aspect-ratio: 4 / 6; overflow: hidden; border-radius: 14px; border: 2px solid rgba(255, 255, 255, 0.15); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25); flex-shrink: 0;">
+    <img 
+      src="/assets/chris.png" 
+      alt="Chris Barcy" 
+      style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; filter: brightness(0.95) contrast(1.03); margin: 0;" 
+    />
+  </div>
+  <p style="flex: 1; min-width: 250px; margin: 0; line-height: 1.7;">
+    Hi! I'm Chris Barcy, and this is my website. I am a Security+ and BTL1 certified University of Pennsylvania student with strong security and IT fundamentals, with hands-on experience in SIEM monitoring, log analysis, and incident response. On this website, you'll find some writeups I have done, as well as various other projects and scripts I have worked on. I am best contacted through my email, <a href="mailto:christopherbarcy@gmail.com">christopherbarcy@gmail.com</a>.
+  </p>
+</div>
